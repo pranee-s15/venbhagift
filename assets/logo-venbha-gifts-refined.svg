@@ -1,0 +1,15 @@
+<svg width="420" height="150" viewBox="20 18 380 125" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <circle cx="126" cy="88" r="74" stroke="#D8B29A" stroke-width="2.2"/>
+  <path d="M55 120C42 110 34 97 31 82C27 62 33 45 47 31" stroke="#D8B29A" stroke-width="2.2" stroke-linecap="round"/>
+  <path d="M73 132C60 124 51 111 48 97" stroke="#D8B29A" stroke-width="2.2" stroke-linecap="round"/>
+  <path d="M83 48C76 43 66 41 58 44C61 53 67 60 75 64C82 68 91 68 98 64C96 56 91 48 83 48Z" stroke="#C38A95" stroke-width="2" fill="none"/>
+  <path d="M49 74C42 69 33 67 25 69C28 78 35 85 43 89C50 93 59 93 66 89C64 81 58 74 49 74Z" stroke="#C38A95" stroke-width="2" fill="none"/>
+  <path d="M68 98C61 93 52 91 44 93C47 102 54 109 62 113C69 117 78 117 85 113C83 105 77 98 68 98Z" stroke="#C38A95" stroke-width="2" fill="none"/>
+  <path d="M83 48C84 58 81 68 76 77" stroke="#C38A95" stroke-width="1.6" stroke-linecap="round"/>
+  <path d="M49 74C50 83 47 92 43 100" stroke="#C38A95" stroke-width="1.6" stroke-linecap="round"/>
+  <path d="M68 98C69 107 66 116 62 124" stroke="#C38A95" stroke-width="1.6" stroke-linecap="round"/>
+  <path d="M111 34C144 28 174 33 198 52" stroke="#E5C8B7" stroke-width="1.8" stroke-linecap="round"/>
+  <text x="92" y="119" fill="#A45468" font-size="84" font-family="Georgia, 'Times New Roman', serif">V</text>
+  <text x="154" y="102" fill="#B76E7C" font-size="56" font-family="'Brush Script MT', 'Segoe Script', cursive">enbha</text>
+  <text x="278" y="126" fill="#A37A70" font-size="24" font-family="Poppins, Arial, sans-serif" letter-spacing="4.5">GIFTS</text>
+</svg>

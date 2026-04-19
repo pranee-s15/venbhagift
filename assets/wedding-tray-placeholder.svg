@@ -1,0 +1,17 @@
+<svg width="960" height="960" viewBox="0 0 960 960" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="960" height="960" fill="#FFF8F2"/>
+  <rect x="56" y="56" width="848" height="848" fill="#F8EEE4" stroke="#D4A373" stroke-width="4"/>
+  <rect x="150" y="208" width="660" height="438" fill="#FFFDF9" stroke="#D4A373" stroke-width="5"/>
+  <path d="M220 284H740" stroke="#EEE1D2" stroke-width="8"/>
+  <path d="M206 594L430 430" stroke="#F7F0E9" stroke-width="78" stroke-linecap="square"/>
+  <path d="M754 594L530 430" stroke="#F7F0E9" stroke-width="78" stroke-linecap="square"/>
+  <circle cx="480" cy="474" r="76" fill="#F3D7CF" stroke="#B9878D" stroke-width="4"/>
+  <circle cx="436" cy="500" r="34" fill="#F0A9B5"/>
+  <circle cx="520" cy="470" r="30" fill="#FFF8F2"/>
+  <path d="M585 512L676 547" stroke="#D4A373" stroke-width="8" stroke-linecap="round"/>
+  <path d="M583 480L680 432" stroke="#D4A373" stroke-width="8" stroke-linecap="round"/>
+  <path d="M375 527L325 576" stroke="#55745B" stroke-width="10" stroke-linecap="round"/>
+  <path d="M542 527L578 582" stroke="#55745B" stroke-width="10" stroke-linecap="round"/>
+  <path d="M284 744C392 700 568 700 676 744" stroke="#A45468" stroke-width="10" stroke-linecap="round"/>
+  <text x="480" y="826" text-anchor="middle" fill="#8B5B61" font-size="54" font-family="Playfair Display, Georgia, serif">Wedding Tray</text>
+</svg>

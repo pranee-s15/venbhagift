@@ -1,0 +1,10 @@
+{
+  "name": "venbha-gifts",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Static homepage for Venbha Gifts with a lightweight local Node server.",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  }
+}

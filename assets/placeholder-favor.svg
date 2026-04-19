@@ -1,0 +1,13 @@
+<svg width="960" height="960" viewBox="0 0 960 960" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="960" height="960" fill="#FFF8F2"/>
+  <rect x="56" y="56" width="848" height="848" fill="#F7E8DA" stroke="#D4A373" stroke-width="4"/>
+  <circle cx="480" cy="420" r="230" fill="#FFFDF9" stroke="#D4A373" stroke-width="4"/>
+  <circle cx="382" cy="418" r="84" fill="#F4D3CB" stroke="#B9878D" stroke-width="3"/>
+  <circle cx="578" cy="418" r="84" fill="#F4D3CB" stroke="#B9878D" stroke-width="3"/>
+  <circle cx="480" cy="524" r="84" fill="#F4D3CB" stroke="#B9878D" stroke-width="3"/>
+  <path d="M382 382C367 396 364 415 367 428C371 443 380 458 382 468C384 458 393 443 397 428C400 415 397 396 382 382Z" fill="#D4A373"/>
+  <path d="M578 382C563 396 560 415 563 428C567 443 576 458 578 468C580 458 589 443 593 428C596 415 593 396 578 382Z" fill="#D4A373"/>
+  <path d="M480 488C465 502 462 521 465 534C469 549 478 564 480 574C482 564 491 549 495 534C498 521 495 502 480 488Z" fill="#D4A373"/>
+  <path d="M268 702C397 646 563 646 692 702" stroke="#A45468" stroke-width="10" stroke-linecap="round"/>
+  <text x="480" y="792" text-anchor="middle" fill="#8B5B61" font-size="54" font-family="Playfair Display, Georgia, serif">Festive Favors</text>
+</svg>
