@@ -542,6 +542,56 @@ function injectProductFrames() {
   });
 }
 
+function setupLinkedProductCards() {
+  const cards = Array.from(
+    document.querySelectorAll(
+      ".product-card[data-product-id]:not(.product-catalog-card), .offer-card[data-product-id]"
+    )
+  );
+
+  cards.forEach((card) => {
+    card.setAttribute("tabindex", "0");
+
+    const openProduct = () => {
+      const productId = card.dataset.productId;
+      if (productId) {
+        window.location.href = `product-detail.html?id=${encodeURIComponent(productId)}`;
+      }
+    };
+
+    card.addEventListener("click", openProduct);
+    card.addEventListener("keydown", (event) => {
+      if (event.key === "Enter" || event.key === " ") {
+        event.preventDefault();
+        openProduct();
+      }
+    });
+  });
+}
+
+function setupCollectionCards() {
+  const cards = Array.from(document.querySelectorAll(".collection-card[data-collection-category]"));
+
+  cards.forEach((card) => {
+    card.setAttribute("tabindex", "0");
+
+    const openCollection = () => {
+      const category = card.dataset.collectionCategory;
+      if (category) {
+        window.location.href = `products.html?category=${encodeURIComponent(category)}`;
+      }
+    };
+
+    card.addEventListener("click", openCollection);
+    card.addEventListener("keydown", (event) => {
+      if (event.key === "Enter" || event.key === " ") {
+        event.preventDefault();
+        openCollection();
+      }
+    });
+  });
+}
+
 function setupProductsPage() {
   if (page !== "products") {
     return;
@@ -551,6 +601,8 @@ function setupProductsPage() {
   const cards = Array.from(document.querySelectorAll(".product-catalog-card"));
   const categoryFilter = document.querySelector("#category-filter");
   const priceFilter = document.querySelector("#price-filter");
+  const params = new URLSearchParams(window.location.search);
+  const initialCategory = params.get("category");
 
   cards.forEach((card, index) => {
     card.style.setProperty("--stagger-index", String(index));
@@ -620,6 +672,16 @@ function setupProductsPage() {
 
   if (priceFilter) {
     priceFilter.addEventListener("change", applyFilters);
+  }
+
+  if (categoryFilter && initialCategory) {
+    const matchingOption = Array.from(categoryFilter.options).some(
+      (option) => option.value === initialCategory
+    );
+
+    if (matchingOption) {
+      categoryFilter.value = initialCategory;
+    }
   }
 
   applyFilters();
@@ -765,6 +827,8 @@ startHeroAnimation();
 startRevealAnimations();
 setupHeaderInteractions();
 injectProductFrames();
+setupLinkedProductCards();
+setupCollectionCards();
 setupProductsPage();
 setupProductDetailPage();
 setupContactPage();
