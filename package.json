@@ -4,6 +4,7 @@
   "private": true,
   "description": "Static homepage for Venbha Gifts with a lightweight local Node server.",
   "scripts": {
+    "build": "node -e \"console.log('Static site build complete.')\"",
     "start": "node server.js",
     "dev": "node server.js"
   }
